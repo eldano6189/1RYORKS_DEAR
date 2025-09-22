@@ -1,0 +1,10 @@
+.container {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+}
+
+.container > div {
+  height: 20rem;
+  border: 1px solid black;
+}

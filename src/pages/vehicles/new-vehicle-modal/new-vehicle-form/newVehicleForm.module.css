@@ -1,0 +1,8 @@
+.container > .subheading {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.container > .item {
+  display: flex;
+}
